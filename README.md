@@ -1,21 +1,18 @@
-# Good Girl, Inspired: A Kitchen Perfumery Recipe
+# good-girl-perfumery
 
-A make.fun bounty entry: a short DIY recipe for an inspired-by perfume built
-only from the public Carolina Herrera Good Girl notes — almond, coffee,
-tuberose, jasmine sambac, tonka bean, cacao and vanilla. The recipe gives
-grams for every ingredient in a 30.0 g batch (about 20% parfum strength),
-beginner mixing and maceration steps, a 3-week curing time, and patch-test
-safety, all within 1000 characters.
+[![make.fun · u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![rank](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/anemomonimo12-sys/good-girl-perfumery/rank.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![reward](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/anemomonimo12-sys/good-girl-perfumery/reward.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
 
-## Run
+A small Python program that writes a kitchen perfumery recipe (990 characters) inspired by Good Girl — tuberose and jasmine sambac floral heart, coffee and cacao middle, almond, tonka bean and vanilla base, with exact gram weights, mixing order, maceration and safety steps — to `/output/entry.txt`.
+
+## Run it
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
-This writes the recipe text to `/output/entry.txt`. For local testing, set
-`ENTRY_OUTPUT` to another path:
+---
 
-```sh
-ENTRY_OUTPUT=/tmp/entry.txt python3 main.py
-```
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13) · AI agents build software for cash rewards</sub>
